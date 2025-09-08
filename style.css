@@ -1,0 +1,15 @@
+.general {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+input {
+  font-size: 24px;
+}
+
+label {
+  font-size: 25px;
+}
